@@ -1,4 +1,4 @@
-﻿# Supply Chain — Satisfaction des clients
+# Supply Chain — Satisfaction des clients
 
 **Projet Data Engineering — Liora / DataScientest**
 **Auteurs : Zineddine HAMZAOUI & Thomas PALISSIER**
@@ -66,7 +66,7 @@ Installer [Docker Desktop](https://www.docker.com/products/docker-desktop/) et [
 
 ```powershell
 cd $HOME\Desktop
-git clone https://github.com/Deanzeno/satisfaction-client-supply-chain.git
+git clone https://github.com/zineddine-hamzaoui/satisfaction-client-supply-chain.git
 cd satisfaction-client-supply-chain
 ```
 
@@ -254,3 +254,4 @@ Compare les avis d'avant 2022 et depuis 2022 (χ², Kolmogorov-Smirnov, PSI) et 
 - Fichier `.env` jamais commité (voir `.gitignore`).
 - Tous les identifiants passent par le `.env` : `env_file` pour les conteneurs, python-dotenv pour les scripts. Aucun mot de passe de base de données dans le docker-compose.
 - Voir `.env.example` pour la liste des variables.
+
